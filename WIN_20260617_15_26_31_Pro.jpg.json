@@ -1,0 +1,104 @@
+{
+  "source_image": "uploads/WIN_20260617_15_26_31_Pro.jpg",
+  "summary": {
+    "total_labels": 10,
+    "total_faces": 2
+  },
+  "faces": [
+    {
+      "EstimatedAgeRange": "19-25 years",
+      "TopEmotion": "HAPPY",
+      "EmotionConfidence": 98.37,
+      "Smiling": true,
+      "Eyeglasses": false
+    },
+    {
+      "EstimatedAgeRange": "16-22 years",
+      "TopEmotion": "CALM",
+      "EmotionConfidence": 99.72,
+      "Smiling": false,
+      "Eyeglasses": false
+    }
+  ],
+  "objects_and_scenes": [
+    {
+      "Label": "Accessories",
+      "Confidence": 100.0,
+      "Category": "Apparel and Accessories"
+    },
+    {
+      "Label": "Formal Wear",
+      "Confidence": 100.0,
+      "Category": "Apparel and Accessories"
+    },
+    {
+      "Label": "Tie",
+      "Confidence": 100.0,
+      "Category": "Apparel and Accessories",
+      "SubcategoryOf": [
+        "Accessories",
+        "Formal Wear"
+      ],
+      "Count": 1
+    },
+    {
+      "Label": "Shirt",
+      "Confidence": 100.0,
+      "Category": "Apparel and Accessories",
+      "SubcategoryOf": [
+        "Clothing"
+      ]
+    },
+    {
+      "Label": "Photography",
+      "Confidence": 99.99,
+      "Category": "Hobbies and Interests"
+    },
+    {
+      "Label": "People",
+      "Confidence": 99.99,
+      "Category": "Person Description",
+      "SubcategoryOf": [
+        "Person"
+      ]
+    },
+    {
+      "Label": "Face",
+      "Confidence": 99.98,
+      "Category": "Person Description",
+      "SubcategoryOf": [
+        "Head",
+        "Person"
+      ]
+    },
+    {
+      "Label": "Head",
+      "Confidence": 99.98,
+      "Category": "Person Description",
+      "SubcategoryOf": [
+        "Person"
+      ]
+    },
+    {
+      "Label": "Portrait",
+      "Confidence": 99.98,
+      "Category": "Hobbies and Interests",
+      "SubcategoryOf": [
+        "Face",
+        "Head",
+        "Person",
+        "Photography"
+      ]
+    },
+    {
+      "Label": "Selfie",
+      "Confidence": 96.54,
+      "Category": "Colors and Visual Composition",
+      "SubcategoryOf": [
+        "Face",
+        "Head",
+        "Person"
+      ]
+    }
+  ]
+}
